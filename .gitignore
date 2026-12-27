@@ -2,3 +2,4 @@ config/local.php
 .DS_Store
 Thumbs.db
 *.log
+config/local.backup.php
